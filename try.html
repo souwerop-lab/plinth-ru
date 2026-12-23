@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Демо: замена фона на фото товара | Plinth</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/plinth-ru/try.html">
+<meta name="description" content="Демо Plinth: выберите фон и свет и посмотрите, как снимок бутылки на кухне превращается в фото для карточки товара. Пример готовый, файлы загружать не нужно.">
+<meta name="theme-color" content="#EDF1F1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Plinth"><meta property="og:title" content="Демо: замена фона на фото товара | Plinth"><meta property="og:description" content="Демо Plinth: выберите фон и свет и посмотрите, как снимок бутылки на кухне превращается в фото для карточки товара. Пример готовый, файлы загружать не нужно."><meta property="og:image" content="https://souwerop-lab.github.io/plinth-ru/og-ru.jpg"><meta property="og:url" content="https://souwerop-lab.github.io/plinth-ru/try.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts-ru/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts-ru/body.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="assets/site.css?v=my0e59eo">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="hdr"><div class="wrap hdr__in">
+  <a class="logo" href="index.html" aria-label="Plinth, на главную"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10.5" r="6.5" fill="currentColor" opacity=".6"/><rect x="3.5" y="19" width="25" height="9.5" rx="4" fill="currentColor"/></svg><span>Plinth</span></a>
+  <nav class="nav" aria-label="Основное меню"><a href="try.html" aria-current="page">Демо</a><a href="use-cases.html">Категории</a><a href="gallery.html">Примеры</a><a href="pricing.html">Цены</a><a href="api.html">API</a><a href="about.html">О компании</a></nav>
+  <div class="hdr__r"><a class="btn btn--sm" href="signup.html">Ранний доступ<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a><button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="sheet" data-menu><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
+<main id="main">
+<section class="ph"><div class="wrap ph--img"><div><span class="eyebrow">Демо</span><h1>Одна бутылка на разных фонах</h1><p class="lede">Результат подготовлен заранее, свой снимок в демо загрузить нельзя.</p></div><div class="ph__img"><img src="assets/img/scene-marble-s.webp" alt="Зелёная бутылка для воды на мраморной столешнице" width="900" height="506"></div></div></section>
+<section class="sec--tight" style="padding-bottom:96px"><div class="wrap">
+<div class="demo" data-demo="try">
+  <div class="demo__ctl">
+    <fieldset><legend>Исходный снимок</legend>
+      <div class="snap"><img src="assets/img/snap-raw-s.webp" alt="Снимок на телефон: зелёная бутылка для воды на заставленной кухонной столешнице" width="176" height="124" loading="lazy"><div><b>bottle-kitchen.jpg</b><small>Это пример. Загрузить свой снимок в демо нельзя.</small></div></div>
+    </fieldset>
+    <fieldset><legend>Фон</legend><div class="chips"><label class="chip"><input type="radio" name="sc-try" value="studio" checked><span>Студия</span></label><label class="chip"><input type="radio" name="sc-try" value="marble"><span>Мрамор</span></label><label class="chip"><input type="radio" name="sc-try" value="concrete"><span>Бетон</span></label><label class="chip"><input type="radio" name="sc-try" value="colour"><span>Цветной фон</span></label><label class="chip"><input type="radio" name="sc-try" value="outdoor"><span>Природа</span></label></div></fieldset>
+    <fieldset><legend>Свет</legend><div class="chips"><label class="chip"><input type="radio" name="tn-try" value="soft"><span>Мягкий</span></label><label class="chip"><input type="radio" name="tn-try" value="natural" checked><span>Естественный</span></label><label class="chip"><input type="radio" name="tn-try" value="crisp"><span>Контрастный</span></label></div></fieldset>
+    <div><div class="lbl" style="font:600 15px var(--f-d);margin-bottom:10px" id="pl-try">Задание для ИИ</div><div class="prompt" role="group" aria-labelledby="pl-try" data-prompt></div></div>
+    <div class="demo__act"><button class="btn" type="button" data-go>Заменить фон<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></span></button><span class="note">Результат подготовлен заранее</span></div>
+  </div>
+  <div class="demo__out" data-out>
+    <div class="demo__fr">
+    <img class="raw" src="assets/img/snap-raw.webp" alt="Снимок на телефон до обработки" width="1000" height="563">
+    <img class="res" src="assets/img/scene-studio.webp" alt="Готовое фото бутылки на студийном фоне" width="1000" height="563" data-res>
+    </div>
+    <span class="demo__tag lg" data-tag>До</span>
+    <div class="demo__seg seg lg" role="group" aria-label="Фото до или после"><button type="button" aria-pressed="true" data-v="raw" style="color:#fff">До</button><button type="button" aria-pressed="false" data-v="res" style="color:#fff" disabled>После</button></div>
+    <div class="demo__st lgs" data-st role="status"><span data-msg>Исходный снимок</span><span class="bar" aria-hidden="true"><i></i></span></div>
+  </div>
+</div>
+</div></section>
+<section class="sec--tight" style="padding-bottom:96px"><div class="wrap"><div class="cta rv"><h2>Запишитесь и получите 20 фото бесплатно</h2><p>Подарок за запись на ранний доступ получат первые 500 участников. Это демо: данные не отправляются и не сохраняются.</p><a class="btn " href="signup.html">Ранний доступ<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a></div></div></section></main>
+
+<footer class="ftr"><div class="wrap">
+  <div class="ftr__g">
+    <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10.5" r="6.5" fill="currentColor" opacity=".6"/><rect x="3.5" y="19" width="25" height="9.5" rx="4" fill="currentColor"/></svg><span>Plinth</span></a><p class="ftr__b">ИИ-сервис для магазинов: студийные фото товаров из снимков на телефон. Сервис вымышленный.</p></div>
+    <div><p class="fh">Продукт</p><ul><li><a href="try.html">Демо</a></li><li><a href="gallery.html">Примеры</a></li><li><a href="pricing.html">Цены</a></li><li><a href="api.html">API и интеграции</a></li></ul></div>
+    <div><p class="fh">Категории</p><ul><li><a href="for-apparel.html">Одежда и обувь</a></li><li><a href="for-beauty.html">Косметика и уход</a></li><li><a href="for-home.html">Дом и интерьер</a></li><li><a href="for-jewelry.html">Украшения и аксессуары</a></li></ul></div>
+    <div><p class="fh">Компания</p><ul><li><a href="about.html">О компании и контакты</a></li><li><a href="security.html">Безопасность и данные</a></li><li><a href="faq.html">Вопросы и ответы</a></li><li><a href="signup.html">Ранний доступ</a></li></ul></div>
+  </div>
+  <div class="ftr__d"><span>Демо-проект, компания вымышленная</span><span><a href="privacy.html">Конфиденциальность</a> &nbsp;·&nbsp; <a href="terms.html">Условия</a></span></div>
+</div></footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Меню" aria-hidden="true"><div class="sheet__bg" data-close></div><div class="sheet__p lgs">
+  <div class="sheet__top"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10.5" r="6.5" fill="currentColor" opacity=".6"/><rect x="3.5" y="19" width="25" height="9.5" rx="4" fill="currentColor"/></svg><span>Plinth</span></a><button class="x" type="button" aria-label="Закрыть меню" data-close><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a class="sheet__l" href="index.html">Главная</a><a class="sheet__l" href="try.html" aria-current="page">Демо</a><a class="sheet__l" href="use-cases.html">Категории</a><a class="sheet__l" href="gallery.html">Примеры</a><a class="sheet__l" href="pricing.html">Цены</a><a class="sheet__l" href="api.html">API</a><a class="sheet__l" href="about.html">О компании</a><a class="sheet__l" href="security.html">Безопасность</a><a class="sheet__l" href="faq.html">Вопросы и ответы</a>
+  <a class="btn " href="signup.html">Ранний доступ<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+</div></div>
+<script src="assets/vendor/gsap.min.js?v=my0e59eo" defer></script>
+<script src="assets/site.js?v=my0e59eo" defer></script>
+</body>
+</html>

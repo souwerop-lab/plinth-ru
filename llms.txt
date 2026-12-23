@@ -1,0 +1,39 @@
+# Plinth
+
+> ИИ-сервис Plinth делает студийные фото товаров для карточек: загрузите снимок с телефона и выберите фон. Демо с готовыми примерами, сервис вымышленный.
+
+## О компании
+
+ИИ-сервис, который делает студийные фото товаров из снимков на телефон. Компания вымышленная, сайт сделан для портфолио.
+
+## Услуги и цены
+
+- Тариф Starter: 10 фото в месяц, фоны «Студия» и «Мрамор», размер фото до 1024 px. — 0 RUB
+- Тариф Seller: 150 фото в месяц, 5 фонов, 3 варианта света, размер фото до 2048 px. — 1,690 RUB
+- Тариф Studio: 600 фото в месяц, пакетная обработка, доступ к API и вебхуки, доступ для 3 сотрудников. — 5,290 RUB
+- Тариф Scale: 2 500 фото в месяц, свои шаблоны фонов, доступ для 10 сотрудников. — 12,900 RUB
+
+## Страницы
+
+- [Главная](https://souwerop-lab.github.io/plinth-ru/): Plinth: студийные фото товаров из снимка на телефон
+- [О компании и контакты | Plinth](https://souwerop-lab.github.io/plinth-ru/about.html)
+- [API и интеграции | Plinth](https://souwerop-lab.github.io/plinth-ru/api.html)
+- [Вопросы и ответы | Plinth](https://souwerop-lab.github.io/plinth-ru/faq.html)
+- [Одежда и обувь | Plinth](https://souwerop-lab.github.io/plinth-ru/for-apparel.html)
+- [Косметика и уход | Plinth](https://souwerop-lab.github.io/plinth-ru/for-beauty.html)
+- [Дом и интерьер | Plinth](https://souwerop-lab.github.io/plinth-ru/for-home.html)
+- [Украшения и аксессуары | Plinth](https://souwerop-lab.github.io/plinth-ru/for-jewelry.html)
+- [Примеры фото до и после | Plinth](https://souwerop-lab.github.io/plinth-ru/gallery.html)
+- [Цены | Plinth](https://souwerop-lab.github.io/plinth-ru/pricing.html)
+- [Политика конфиденциальности | Plinth](https://souwerop-lab.github.io/plinth-ru/privacy.html)
+- [Безопасность и данные | Plinth](https://souwerop-lab.github.io/plinth-ru/security.html)
+- [Ранний доступ | Plinth](https://souwerop-lab.github.io/plinth-ru/signup.html)
+- [Условия использования | Plinth](https://souwerop-lab.github.io/plinth-ru/terms.html)
+- [Демо: замена фона на фото товара | Plinth](https://souwerop-lab.github.io/plinth-ru/try.html)
+- [Категории товаров | Plinth](https://souwerop-lab.github.io/plinth-ru/use-cases.html)
+
+## Вопросы и ответы
+
+- Что делает Plinth? Plinth делает из снимка на телефон студийное фото товара с чистым фоном и ровным светом. Это демо-сайт, все фото на нём подготовлены заранее.
+- Как считаются фото в тарифе? Считаются только готовые фото размером до 2048 px. Повторная обработка на том же фоне стоит вдвое меньше.
+- Вы обучаете ИИ на моих снимках? Нет. Снимки нужны только для того, чтобы сделать фото ваших товаров.
